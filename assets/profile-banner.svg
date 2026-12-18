@@ -2,12 +2,21 @@
   <title id="title">Hi, I'm Anna Felix</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7899ef"/>
-      <stop offset="52%" stop-color="#a88aee"/>
-      <stop offset="100%" stop-color="#79d0df"/>
+      <stop offset="0%" stop-color="#7899ef">
+        <animate attributeName="stop-color" values="#7899ef;#8e83ed;#72c8df;#7899ef" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="52%" stop-color="#a88aee">
+        <animate attributeName="stop-color" values="#a88aee;#79b9e8;#a58bed;#a88aee" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#79d0df">
+        <animate attributeName="stop-color" values="#79d0df;#8b91ed;#75d0c8;#79d0df" dur="10s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
   </defs>
   <rect width="2048" height="502" fill="#ffffff"/>
-  <path d="M10 46 H2038 V409 C1740 386 1480 310 1170 350 C850 392 620 397 10 358 Z" fill="url(#bg)"/>
+  <path fill="url(#bg)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M10 46 H2038 V409 C1740 386 1480 310 1170 350 C850 392 620 397 10 358 Z;M10 46 H2038 V409 C1740 365 1480 345 1170 365 C850 380 620 370 10 358 Z;M10 46 H2038 V409 C1740 386 1480 310 1170 350 C850 392 620 397 10 358 Z"/>
+  </path>
   <text x="1024" y="242" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="90" font-weight="700" fill="#ffffff">Hi, I'm Anna Felix 👋</text>
 </svg>
