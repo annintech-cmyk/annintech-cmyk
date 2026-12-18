@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="502" viewBox="0 0 2048 502" role="img" aria-labelledby="title">
+  <title id="title">Hi, I'm Anna Felix</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7899ef"/>
+      <stop offset="52%" stop-color="#a88aee"/>
+      <stop offset="100%" stop-color="#79d0df"/>
+    </linearGradient>
+  </defs>
+  <rect width="2048" height="502" fill="#ffffff"/>
+  <path d="M10 46 H2038 V409 C1740 386 1480 310 1170 350 C850 392 620 397 10 358 Z" fill="url(#bg)"/>
+  <text x="1024" y="242" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="90" font-weight="700" fill="#ffffff">Hi, I'm Anna Felix 👋</text>
+</svg>
