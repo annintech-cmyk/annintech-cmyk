@@ -1,22 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="502" viewBox="0 0 2048 502" role="img" aria-labelledby="title">
-  <title id="title">Hi, I'm Anna Felix</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Hi, I'm Anna Felix</title>
+  <desc id="d">Senior Software Engineer: Java, Spring Boot, Full-Stack and Mobile</desc>
+  <style>
+    .title{font:700 54px 'Segoe UI',Arial,Helvetica,sans-serif;fill:#fff;opacity:0;animation:up .9s ease-out .2s forwards}
+    .sub{font:600 22px 'Segoe UI',Arial,Helvetica,sans-serif;fill:#fff;opacity:0;animation:up .9s ease-out .8s forwards}
+    .tags{font:500 16px 'Consolas','Courier New',monospace;fill:#e0f2fe;opacity:0;animation:up .9s ease-out 1.4s forwards}
+    .glyph{font:700 34px 'Consolas','Courier New',monospace;fill:#fff;opacity:.16}
+    .f1{animation:float 7s ease-in-out infinite}
+    .f2{animation:float 9s ease-in-out -2s infinite}
+    .f3{animation:float 8s ease-in-out -4s infinite}
+    .f4{animation:float 10s ease-in-out -1s infinite}
+    .wave1{animation:drift 12s linear infinite}
+    .wave2{animation:drift 18s linear infinite reverse}
+    .cursor{animation:blink 1s step-end infinite}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+    @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+    @keyframes blink{50%{opacity:0}}
+  </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7899ef">
-        <animate attributeName="stop-color" values="#7899ef;#8e83ed;#72c8df;#7899ef" dur="10s" repeatCount="indefinite"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB;#7C3AED;#06B6D4;#2563EB" dur="12s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="52%" stop-color="#a88aee">
-        <animate attributeName="stop-color" values="#a88aee;#79b9e8;#a58bed;#a88aee" dur="10s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#06B6D4;#2563EB;#7C3AED" dur="12s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#79d0df">
-        <animate attributeName="stop-color" values="#79d0df;#8b91ed;#75d0c8;#79d0df" dur="10s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#2563EB;#7C3AED;#06B6D4" dur="12s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
+    <clipPath id="shape">
+      <path d="M0 0H1200V240C1050 275 900 215 750 238C600 262 450 280 300 252C180 230 90 245 0 260Z"/>
+    </clipPath>
   </defs>
-  <rect width="2048" height="502" fill="#ffffff"/>
-  <path fill="url(#bg)">
-    <animate attributeName="d" dur="6s" repeatCount="indefinite"
-      values="M10 46 H2038 V409 C1740 386 1480 310 1170 350 C850 392 620 397 10 358 Z;M10 46 H2038 V409 C1740 365 1480 345 1170 365 C850 380 620 370 10 358 Z;M10 46 H2038 V409 C1740 386 1480 310 1170 350 C850 392 620 397 10 358 Z"/>
-  </path>
-  <text x="1024" y="242" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="90" font-weight="700" fill="#ffffff">Hi, I'm Anna Felix 👋</text>
+
+  <g clip-path="url(#shape)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <!-- moving light waves inside the banner -->
+    <g class="wave1" fill="#fff" opacity=".08">
+      <path d="M0 200C150 170 300 230 450 200S750 170 900 200 1200 230 1200 200V300H0Z"/>
+      <path d="M1200 200C1350 170 1500 230 1650 200S1950 170 2100 200 2400 230 2400 200V300H1200Z"/>
+    </g>
+    <g class="wave2" fill="#fff" opacity=".06">
+      <path d="M0 220C200 250 400 190 600 220S1000 250 1200 220V300H0Z"/>
+      <path d="M1200 220C1400 250 1600 190 1800 220S2200 250 2400 220V300H1200Z"/>
+    </g>
+    <!-- floating code glyphs -->
+    <text class="glyph f1" x="70" y="80">{ }</text>
+    <text class="glyph f2" x="1060" y="70">&lt;/&gt;</text>
+    <text class="glyph f3" x="150" y="200">@</text>
+    <text class="glyph f4" x="1010" y="190">( )</text>
+  </g>
+
+  <text class="title" x="600" y="105" text-anchor="middle">Hi, I'm Anna Felix 👋</text>
+  <text class="sub" x="600" y="150" text-anchor="middle">Senior Software Engineer · Java &amp; Spring Boot · Full-Stack &amp; Mobile</text>
+  <text class="tags" x="600" y="188" text-anchor="middle">Java 17/21 · Spring Boot 3 · Angular · Kotlin · Azure<tspan class="cursor"> ▌</tspan></text>
 </svg>
