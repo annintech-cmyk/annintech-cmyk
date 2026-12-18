@@ -1,7 +1,7 @@
-<!-- Profile banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=190&section=header&text=Hi%2C%20I'm%20Anna%20Felix%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Software%20Engineer%20%7C%20Full-Stack%20%26%20Mobile&descAlignY=60&descSize=17" alt="Anna Felix profile banner" />
-</p>
+<!-- Reliable profile header: no external image service required -->
+<h1 align="center">Hi, I'm Anna Felix 👋</h1>
+<h3 align="center">Senior Software Engineer | Full-Stack & Mobile</h3>
+<p align="center">Java · Spring Boot · Angular · Kotlin · Android · Swift · AI</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anna-felix-5741ba54/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -139,6 +139,4 @@ I'm always interested in connecting with fellow software engineers, discussing t
   <i>Building reliable software. Learning continuously. Creating meaningful impact. 🚀</i>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:2563EB&height=100&section=footer" alt="Profile footer" />
-</p>
+
