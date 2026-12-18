@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">Hi, I'm Anna Felix</title>
-  <desc id="d">Senior Software Engineer: Java, Spring Boot, AI, Full-Stack and Mobile</desc>
+  <desc id="d">Software Engineer: Java, Spring Boot, AI, Full-Stack, Mobile and Data Engineering</desc>
   <style>
     .title{font:700 54px 'Segoe UI',Arial,Helvetica,sans-serif;fill:#fff;opacity:0;animation:up .9s ease-out .2s forwards}
-    .sub{font:600 22px 'Segoe UI',Arial,Helvetica,sans-serif;fill:#fff;opacity:0;animation:up .9s ease-out .8s forwards}
+    .sub{font:600 20px 'Segoe UI',Arial,Helvetica,sans-serif;fill:#fff;opacity:0;animation:up .9s ease-out .8s forwards}
     .tags{font:500 16px 'Consolas','Courier New',monospace;fill:#e0f2fe;opacity:0;animation:up .9s ease-out 1.4s forwards}
     .glyph{font:700 34px 'Consolas','Courier New',monospace;fill:#fff;opacity:.16}
     .f1{animation:float 7s ease-in-out infinite}
@@ -54,6 +54,6 @@
   </g>
 
   <text class="title" x="600" y="105" text-anchor="middle">Hi, I'm Anna Felix 👋</text>
-  <text class="sub" x="600" y="150" text-anchor="middle">Senior Software Engineer · Java &amp; Spring Boot · AI &amp; LLMs · Full-Stack &amp; Mobile</text>
-  <text class="tags" x="600" y="188" text-anchor="middle">Java 17/21 · Spring Boot 3 · LLM · RAG · Angular · Kotlin · Azure<tspan class="cursor"> ▌</tspan></text>
+  <text class="sub" x="600" y="150" text-anchor="middle">Software Engineer · Java &amp; Spring Boot · AI &amp; LLMs · Full-Stack &amp; Mobile · Data Engineering</text>
+  <text class="tags" x="600" y="188" text-anchor="middle">Java · Python · LLM · RAG · Kotlin · Swift · Angular · React Native<tspan class="cursor"> ▌</tspan></text>
 </svg>
