@@ -1,166 +1,144 @@
-<!-- Banner -->
+<!-- Profile banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,50:7F52FF,100:FF6F00&height=200&section=header&text=Hi%2C%20I'm%20Anna%20Felix%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Data%20Engineer&descAlignY=58&descSize=18" alt="banner" />
-</p>
-
-<!-- Typing SVG -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F52FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+9%2B+years;Kotlin+%E2%80%A2+Jetpack+Compose+%E2%80%A2+KMP;Data+Engineer+%7C+PySpark+%E2%80%A2+Databricks+%E2%80%A2+AWS;Clean+Architecture+%E2%80%A2+TDD+%E2%80%A2+CI%2FCD" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=190&section=header&text=Hi%2C%20I'm%20Anna%20Felix%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Software%20Engineer%20%7C%20Full-Stack%20%26%20Mobile&descAlignY=60&descSize=17" alt="Anna Felix profile banner" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=annintech-cmyk&label=Profile%20views&color=7F52FF&style=flat" alt="profile views" />
-  <a href="https://www.linkedin.com/in/anna-felix-5741ba54/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-  <a href="https://medium.com/@annafelix"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" alt="medium" /></a>
+  <a href="https://www.linkedin.com/in/anna-felix-5741ba54/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@annafelix"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://github.com/annintech-cmyk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=annintech-cmyk&label=Profile%20views&color=7C3AED&style=flat" alt="Profile views" />
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 📱 **Software Engineer** by profession, building production-grade mobile apps
-- 🧩 Specializing in **Kotlin, Jetpack Compose, Kotlin Multiplatform**, with native iOS (**Swift/SwiftUI**) and **React Native**
-- 🏛️ Passionate about **Clean Architecture, MVVM/MVI, SOLID, TDD** and secure-by-design apps
-- 📊 Growing as a **Data Engineer** — ETL/ELT pipelines with **Python, SQL, PySpark, Databricks, Delta Lake & AWS S3**
-- 🧠 Thesis: *Sentiment Analysis of Luxembourgish* using BERT, FastText, Word2Vec & Doc2Vec
-- 🏅 **Associate Android Developer** certified · **Generative AI for Developers**
-- 🤝 Love code reviews, architecture discussions and mentoring
-- 🌍 English — fluent · French — conversational (learning at INL)
+I'm a **Senior Software Engineer with 9+ years of experience** building and maintaining production applications across mobile and full-stack environments.
 
-> *Shipping quality, one sprint at a time.* 🚀
+- 💻 Backend development with **Java, Spring Boot and REST APIs**
+- 🌐 Frontend development with **Angular, TypeScript and web technologies**
+- 📱 Native mobile development with **Android, Kotlin, Jetpack Compose and Swift**
+- 🔀 Cross-platform development with **Kotlin Multiplatform (KMP) and React Native**
+- 🔐 Application security, authentication and authorization with **Spring Security, OAuth 2.0 and JWT**
+- ☁️ Cloud and data technologies including **Azure, AWS, Python, SQL and Databricks**
+- ⚙️ CI/CD, automated testing, clean code and maintainable architecture
+- 🤖 Interested in practical AI integration and AI-assisted software development
+
+I enjoy solving engineering problems, designing reliable applications and continuously learning new technologies.
 
 ---
 
-## 🌐 Connect With Me
+## 🛠️ Tech Stack
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/anna-felix-5741ba54/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@annafelix"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://github.com/annintech-cmyk?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:annakaimlettu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+### Backend Development
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge" alt="REST API" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
----
+### Frontend Development
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS" />
+</p>
 
-## 💻 Tech Stack
+### Mobile Development
+<p>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin Multiplatform" />
+</p>
 
-<table>
-  <tr>
-    <td><b>📱 Android</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" />
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" />
-      <img src="https://img.shields.io/badge/Coroutines%20%26%20Flow-7F52FF?style=flat&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Room-3DDC84?style=flat&logo=android&logoColor=white" />
-      <img src="https://img.shields.io/badge/Material%203-757575?style=flat&logo=materialdesign&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🔀 Cross-Platform & iOS</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/KMP-7F52FF?style=flat&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white" />
-      <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white" />
-      <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🏛️ Architecture</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MVVM-555555?style=flat" />
-      <img src="https://img.shields.io/badge/MVI-555555?style=flat" />
-      <img src="https://img.shields.io/badge/Clean%20Architecture-555555?style=flat" />
-      <img src="https://img.shields.io/badge/SOLID-555555?style=flat" />
-      <img src="https://img.shields.io/badge/Modular-555555?style=flat" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🔌 DI & Networking</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Hilt-34A853?style=flat&logo=android&logoColor=white" />
-      <img src="https://img.shields.io/badge/Dagger%202-2C3E50?style=flat" />
-      <img src="https://img.shields.io/badge/Koin-F88909?style=flat&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Retrofit-48B983?style=flat&logo=square&logoColor=white" />
-      <img src="https://img.shields.io/badge/OkHttp-3E4348?style=flat&logo=square&logoColor=white" />
-      <img src="https://img.shields.io/badge/RxJava-B7178C?style=flat&logo=reactivex&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>📊 Data Engineering</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white" />
-      <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white" />
-      <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat&logo=delta&logoColor=white" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" />
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>☁️ Cloud & Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" />
-      <img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white" />
-      <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>⚙️ DevOps & Testing</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat&logo=gitlab&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white" />
-      <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white" />
-      <img src="https://img.shields.io/badge/Fastlane-00F200?style=flat&logo=fastlane&logoColor=black" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white" />
-      <img src="https://img.shields.io/badge/Mockito-78A641?style=flat" />
-      <img src="https://img.shields.io/badge/Espresso-3DDC84?style=flat&logo=android&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🤖 AI-Assisted Dev</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=flat&logo=googlegemini&logoColor=white" />
-      <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white" />
-    </td>
-  </tr>
-</table>
+### Architecture, Security & Data
+<p>
+  <img src="https://img.shields.io/badge/MVVM-555555?style=flat-square" alt="MVVM" />
+  <img src="https://img.shields.io/badge/Clean%20Architecture-555555?style=flat-square" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/SOLID-555555?style=flat-square" alt="SOLID" />
+  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/OAuth%202.0-EB5424?style=flat-square" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat-square" alt="Delta Lake" />
+</p>
+
+### Cloud, DevOps & Tools
+<p>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+### Testing & AI-Assisted Development
+<p>
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit" />
+  <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square" alt="Mockito" />
+  <img src="https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white" alt="Jasmine" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=flat-square" alt="Generative AI" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [**Databricks ETL Pipeline**](https://github.com/annintech-cmyk/databrinks-consolidate-with-sports-data) | Ingests raw sports & FMCG data from AWS S3, cleans and consolidates it into Delta Lake tables, with SQL denormalisation and Databricks SQL dashboards. | Python · Spark · Databricks · Delta Lake · S3 |
-| [**Data Cleaning Pipeline**](https://github.com/annintech-cmyk/data-cleaning-from-scrach-numpy-pandas) | Hands-on data preparation: missing values, joins, pivots, regex extraction, string normalisation and type casting. | Python · Pandas · NumPy · Jupyter |
-| [**Containerised Python App**](https://github.com/annintech-cmyk/docker-exp-with-addition) | A Python application containerised with Docker for scalable pipeline deployment. | Python · Docker |
+Explore my repositories for practical examples of software development, mobile applications, backend services and data workflows.
+
+| Area | What to explore |
+|---|---|
+| 📱 Mobile development | Android, Kotlin, Jetpack Compose and cross-platform development |
+| ☕ Backend engineering | Java, Spring Boot, APIs and application architecture |
+| 🌐 Full-stack development | Angular, TypeScript and backend integration |
+| 📊 Data engineering | Python, SQL, PySpark and Databricks |
+| 🐳 DevOps | Docker and development automation |
+
+**[Explore all my repositories →](https://github.com/annintech-cmyk?tab=repositories)**
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=annintech-cmyk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=annintech-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=annintech-cmyk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=annintech-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=annintech-cmyk&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=annintech-cmyk&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-<!-- Footer -->
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with fellow software engineers, discussing technology and exploring interesting engineering opportunities.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/anna-felix-5741ba54/)
+- ✍️ [Medium](https://medium.com/@annafelix)
+- 💻 [GitHub Repositories](https://github.com/annintech-cmyk?tab=repositories)
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6F00,50:7F52FF,100:3DDC84&height=110&section=footer" alt="footer" />
+  <i>Building reliable software. Learning continuously. Creating meaningful impact. 🚀</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:2563EB&height=100&section=footer" alt="Profile footer" />
 </p>
