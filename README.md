@@ -1,7 +1,7 @@
-<!-- Reliable profile header: no external image service required -->
-<h1 align="center">Hi, I'm Anna Felix 👋</h1>
-<h3 align="center">Senior Software Engineer | Full-Stack & Mobile</h3>
-<p align="center">Java · Spring Boot · Angular · Kotlin · Android · Swift · AI</p>
+<!-- Custom gradient profile banner -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/annintech-cmyk/annintech-cmyk/main/assets/profile-banner.svg" alt="Hi, I'm Anna Felix" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anna-felix-5741ba54/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
